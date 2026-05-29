@@ -1,0 +1,58 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --bg: 244 245 249;
+    --panel: 255 255 255;
+    --elevated: 255 255 255;
+    --fg: 17 18 28;
+    --muted: 110 116 134;
+    --line: 226 228 236;
+    color-scheme: light;
+  }
+  .dark {
+    --bg: 10 11 17;
+    --panel: 17 19 28;
+    --elevated: 24 26 38;
+    --fg: 236 238 245;
+    --muted: 143 148 168;
+    --line: 33 36 51;
+    color-scheme: dark;
+  }
+  * {
+    @apply border-line;
+  }
+  body {
+    @apply bg-bg text-fg antialiased;
+  }
+}
+
+@layer utilities {
+  .scroll-thin::-webkit-scrollbar {
+    height: 9px;
+    width: 9px;
+  }
+  .scroll-thin::-webkit-scrollbar-thumb {
+    background: rgb(var(--line));
+    border-radius: 9999px;
+  }
+  .scroll-thin::-webkit-scrollbar-track {
+    background: transparent;
+  }
+}
+
+/* priority accents */
+.prio-Low {
+  @apply bg-sky-500/15 text-sky-500;
+}
+.prio-Medium {
+  @apply bg-amber-500/15 text-amber-500;
+}
+.prio-High {
+  @apply bg-orange-500/15 text-orange-500;
+}
+.prio-Urgent {
+  @apply bg-red-500/15 text-red-500;
+}
