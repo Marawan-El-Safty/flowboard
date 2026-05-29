@@ -48,7 +48,7 @@
   @apply bg-sky-500/15 text-sky-500;
 }
 .prio-Medium {
-  @apply bg-amber-500/15 text-amber-500;
+  @apply bg-violet-500/15 text-violet-500;
 }
 .prio-High {
   @apply bg-orange-500/15 text-orange-500;

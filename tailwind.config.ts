@@ -12,7 +12,7 @@ const config: Config = {
         fg: "rgb(var(--fg) / <alpha-value>)",
         muted: "rgb(var(--muted) / <alpha-value>)",
         line: "rgb(var(--line) / <alpha-value>)",
-        brand: { DEFAULT: "#6366f1", soft: "#818cf8" },
+        brand: { DEFAULT: "#f59e0b", soft: "#fbbf24" },
       },
       fontFamily: { sans: ["var(--font-sans)", "system-ui", "sans-serif"] },
     },
