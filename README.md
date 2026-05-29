@@ -10,7 +10,7 @@ sign-up or setup to try it. It's also wired to optionally sync to a Postgres
 database through Supabase if you want real accounts (the schema and the data
 layer for that are included).
 
-**Live:** _add your Vercel link here_
+**Live:** https://flowboard-theta-two.vercel.app
 
 ## Screenshots
 
